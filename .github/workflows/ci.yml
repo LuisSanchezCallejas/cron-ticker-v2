@@ -22,7 +22,7 @@ jobs:
           node-version: '22.21.1'
       
       - name: Install Dependencies
-        run: npm install
+        run: npm Install
       
       - name: Run tests
         run: npm run test
